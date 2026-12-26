@@ -1,0 +1,18 @@
+Buatlah satu website yang namanya Travel Everywhere Planner
+Isinya ada daftar negara yang ingin dikunjungi
+Di setiap negara ada kategori
+Museum
+Universitas
+Kafe/Restoran
+Penginapan yang Recommended
+Landscape & Taman
+Monumen/Landmark
+Perpustakaan & Toko Buku
+Lainnya
+
+Nah nanti ada planner, kayak orang bisa masukin tanggal aproximasi dia berangkat, dan pulang. Dia bisa pilih negara, terus letakin di stiap hari objek yang dia inginkan. Satu kali keberangkatan bisa beberapa negara.
+Terus dia bisa susun itinerary Akomodasi. Mana, makan berapa, transport berapa, jenis transportnya ada juga pesawat. 
+Databasenya di lokal dulu aja.
+Kamu bisa buat negaranya Kanada Amerika Serikat, Romania, Selandia Baru, Maroko, Jepang, Korea, RRC, nanti bisa ditambahkan.
+
+Gunakan sqldb kalau perlu
